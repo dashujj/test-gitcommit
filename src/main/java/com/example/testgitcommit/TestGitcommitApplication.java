@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class TestGitcommitApplication {
 
     public static void main(String[] args) {
+        System.out.println("第二次修改");
         SpringApplication.run(TestGitcommitApplication.class, args);
     }
 
